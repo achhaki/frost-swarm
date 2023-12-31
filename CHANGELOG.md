@@ -4,3 +4,4 @@
 - 2023-12-30: update license headers
 - 2023-12-30: update contract compiler
 - 2023-12-31: bump dependency versions
+- 2023-12-31: configure hardhat network
