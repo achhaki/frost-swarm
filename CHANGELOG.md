@@ -3,3 +3,4 @@
 - 2023-12-30: wire up wallet connect
 - 2023-12-30: update license headers
 - 2023-12-30: update contract compiler
+- 2023-12-31: bump dependency versions
