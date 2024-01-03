@@ -6,3 +6,4 @@
 - 2023-12-31: bump dependency versions
 - 2023-12-31: configure hardhat network
 - 2023-12-31: add .env.example
+- 2024-01-03: add security notes
