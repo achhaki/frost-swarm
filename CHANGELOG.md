@@ -8,3 +8,4 @@
 - 2023-12-31: add .env.example
 - 2024-01-03: add security notes
 - 2024-01-04: add security notes
+- 2024-01-05: add initial project scaffold
