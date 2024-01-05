@@ -9,3 +9,4 @@
 - 2024-01-03: add security notes
 - 2024-01-04: add security notes
 - 2024-01-05: add initial project scaffold
+- 2024-01-05: fix nonce handling in mint
